@@ -1,0 +1,423 @@
+<main class="main-body">
+  <div class="profile-container">
+    <a href="/profile" class="back-link"><i class="fas fa-arrow-left"></i> Назад към профила</a>
+
+    <div class="dashboard-layout">
+      <!-- Left Sidebar: Child Info, Dances, Danger Zone -->
+      <aside class="dashboard-sidebar">
+        <!-- Child Card -->
+        <div class="child-sidebar-card glass-card">
+          <div class="child-large-avatar-wrapper">
+            <% if (child.avatar_url) { %>
+              <img src="<%= child.avatar_url %>" alt="<%= child.name %>" class="child-avatar-img">
+              <% } else { %>
+                <div class="child-large-avatar-emoji">🩰</div>
+                <% } %>
+
+                  <% if (userRole==='admin' || child.parent_id===userId) { %>
+                    <form action="/profile/child/<%= child.id %>/upload-avatar" method="POST"
+                      enctype="multipart/form-data" id="avatar-form" class="avatar-hover-overlay">
+                      <label for="avatar-input" class="avatar-upload-label">
+                        <i class="fas fa-camera"></i>
+                        <span>Смени снимка</span>
+                      </label>
+                      <input type="file" name="avatar" id="avatar-input" accept="image/*"
+                        onchange="document.getElementById('avatar-form').submit();" style="display: none;">
+                    </form>
+                    <% } %>
+          </div>
+          <div class="child-sidebar-info">
+            <h2>
+              <%= child.name %>
+            </h2>
+            <span class="age-tag">Група: <%= child.age_group %> г.</span>
+          </div>
+        </div>
+
+
+
+        <!-- Danger Zone -->
+        <div class="danger-zone-compact glass-card">
+          <h4><i class="fas fa-exclamation-triangle"></i> Опасна зона</h4>
+          <p>Премахването на детето ще изтрие изцяло информацията от системата ни.</p>
+          <form action="/profile/delete-child/<%= child.id %>" method="POST"
+            data-confirm="Наистина ли искате да изтриете профила на детето? Това действие е необратимо!">
+            <button type="submit" class="btn btn-danger btn-sm btn-full">
+              <i class="fas fa-trash"></i> Премахни дете
+            </button>
+          </form>
+        </div>
+      </aside>
+
+      <!-- Right Content: Weekly Schedules & Web Push Settings -->
+      <section class="dashboard-content">
+
+        <!-- Push Notification Control Card -->
+        <div class="checkpoints-container glass-card" style="margin-bottom: 2rem;">
+          <h3><i class="fas fa-bell"></i> Нотификации на телефона</h3>
+          <div class="push-settings-box">
+            <p>Включете уеб push известията, за да получавате напомняния за предстоящи тренировки директно на вашия
+              мобилен телефон или компютър.</p>
+
+            <div id="push-support-warning" class="push-status-alert warning" style="display: none;">
+              <i class="fas fa-exclamation-circle"></i> Този браузър или връзка (HTTP) не поддържа Web Push известия. За
+              реални push нотификации е необходим сигурен протокол (HTTPS) или локален localhost.
+            </div>
+
+            <div class="push-status-card">
+              <div class="status-indicator">
+                <span class="status-label">Статус на известията:</span>
+                <span id="push-status-badge" class="badge-status pending">Зареждане...</span>
+              </div>
+
+              <div class="push-actions" style="margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                <button id="btn-enable-push" class="btn btn-primary" style="display: none;">
+                  <i class="fas fa-bell"></i> Активирай известия на телефона
+                </button>
+                <button id="btn-disable-push" class="btn btn-secondary" style="display: none;">
+                  <i class="fas fa-bell-slash"></i> Спиране на известия
+                </button>
+                <button id="btn-test-push" class="btn btn-accent" style="display: none;">
+                  <i class="fas fa-paper-plane"></i> ⚡ Изпрати тестово известие
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weekly Schedule Card -->
+        <div class="checkpoints-container glass-card">
+          <h3><i class="far fa-clock"></i> Седмичен график на тренировките</h3>
+          <p class="schedule-subtitle">Спрямо възрастовата група на детето: <strong>
+              <%= child.age_group %> години
+            </strong></p>
+
+          <% if (schedules.length===0) { %>
+            <div class="empty-state">
+              <p>Няма въведен седмичен график за тази възрастова група.</p>
+            </div>
+            <% } else { %>
+              <div class="schedule-timeline">
+                <% const bulgarianDays={ 1: 'Понеделник' , 2: 'Вторник' , 3: 'Сряда' , 4: 'Четвъртък' , 5: 'Петък' ,
+                  6: 'Събота' , 7: 'Неделя' }; schedules.forEach(function(slot) { %>
+                  <div class="schedule-card">
+                    <div class="schedule-day-badge">
+                      <i class="far fa-calendar-alt"></i>
+                      <%= bulgarianDays[slot.day_of_week] %>
+                    </div>
+                    <div class="schedule-time-details">
+                      <span class="time-range">
+                        <i class="far fa-clock"></i>
+                        <%= slot.start_time %> - <%= slot.end_time %> ч.
+                      </span>
+                      <span class="group-class-type">🩰 Редовна репетиция</span>
+                    </div>
+                  </div>
+                  <% }) %>
+              </div>
+              <% } %>
+        </div>
+
+      </section>
+    </div>
+  </div>
+</main>
+
+<script>
+  const VAPID_PUBLIC_KEY = '<%= vapidPublicKey %>';
+
+  const pushSupportWarning = document.getElementById('push-support-warning');
+  const pushStatusBadge = document.getElementById('push-status-badge');
+  const btnEnablePush = document.getElementById('btn-enable-push');
+  const btnDisablePush = document.getElementById('btn-disable-push');
+  const btnTestPush = document.getElementById('btn-test-push');
+
+  let isSubscribed = false;
+  let swRegistration = null;
+
+  // Helper to convert base64 VAPID key to Uint8Array
+  function urlB64ToUint8Array(base64String) {
+    const padding = '='.repeat((4 - base64String.length % 4) % 4);
+    const base64 = (base64String + padding)
+      .replace(/\-/g, '+')
+      .replace(/_/g, '/');
+
+    const rawData = window.atob(base64);
+    const outputArray = new Uint8Array(rawData.length);
+
+    for (let i = 0; i < rawData.length; ++i) {
+      outputArray[i] = rawData.charCodeAt(i);
+    }
+    return outputArray;
+  }
+
+  // Initialize service worker and check push registration status
+  async function initPush() {
+    if (!('serviceWorker' in navigator) || !('PushManager' in window)) {
+      pushSupportWarning.style.display = 'block';
+      pushStatusBadge.textContent = 'Неподдържано';
+      pushStatusBadge.className = 'badge-status error';
+      return;
+    }
+
+    try {
+      // Register service worker
+      swRegistration = await navigator.serviceWorker.register('/sw.js');
+      console.log('Service Worker registered successfully:', swRegistration);
+
+      // Check current subscription
+      const subscription = await swRegistration.pushManager.getSubscription();
+      isSubscribed = !(subscription === null);
+
+      updateSubscriptionUI(subscription);
+    } catch (error) {
+      console.error('Service Worker registration or subscription fetch failed:', error);
+      pushStatusBadge.textContent = 'Грешка при зареждане';
+      pushStatusBadge.className = 'badge-status error';
+    }
+  }
+
+  // Update UI based on subscription status
+  function updateSubscriptionUI(subscription) {
+    if (isSubscribed) {
+      pushStatusBadge.textContent = 'АКТИВНИ';
+      pushStatusBadge.className = 'badge-status success';
+      btnEnablePush.style.display = 'none';
+      btnDisablePush.style.display = 'inline-block';
+      btnTestPush.style.display = 'inline-block';
+    } else {
+      pushStatusBadge.textContent = 'НЕАКТИВНИ';
+      pushStatusBadge.className = 'badge-status pending';
+      btnEnablePush.style.display = 'inline-block';
+      btnDisablePush.style.display = 'none';
+      btnTestPush.style.display = 'none';
+    }
+  }
+
+  // Handle Subscribe Action
+  async function subscribeUser() {
+    const applicationServerKey = urlB64ToUint8Array(VAPID_PUBLIC_KEY);
+    try {
+      const subscription = await swRegistration.pushManager.subscribe({
+        userVisibleOnly: true,
+        applicationServerKey: applicationServerKey
+      });
+
+      console.log('User successfully subscribed:', subscription);
+
+      // Send to server
+      const response = await fetch('/profile/subscribe', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(subscription)
+      });
+
+      if (response.ok) {
+        isSubscribed = true;
+        updateSubscriptionUI(subscription);
+      } else {
+        throw new Error('Server failed to store push subscription.');
+      }
+    } catch (err) {
+      console.error('Failed to subscribe user:', err);
+      alert('Възникна грешка при активиране на известията: ' + err.message);
+    }
+  }
+
+  // Handle Unsubscribe Action
+  async function unsubscribeUser() {
+    try {
+      const subscription = await swRegistration.pushManager.getSubscription();
+      if (subscription) {
+        await subscription.unsubscribe();
+        console.log('User unsubscribed successfully.');
+        isSubscribed = false;
+        updateSubscriptionUI(null);
+      }
+    } catch (err) {
+      console.error('Error during unsubscription:', err);
+    }
+  }
+
+  // Handle Test Notification Action
+  async function triggerTestNotification() {
+    try {
+      btnTestPush.disabled = true;
+      btnTestPush.textContent = 'Изпращане...';
+
+      const response = await fetch('/profile/send-test-push', {
+        method: 'POST'
+      });
+
+      if (response.ok) {
+        console.log('Test push notification triggered successfully!');
+      } else {
+        alert('Неуспешно изпращане на тестова нотификация.');
+      }
+    } catch (err) {
+      console.error('Error triggering test push:', err);
+    } finally {
+      btnTestPush.disabled = false;
+      btnTestPush.innerHTML = '<i class="fas fa-paper-plane"></i> ⚡ Изпрати тестово известие';
+    }
+  }
+
+  // Event Listeners
+  btnEnablePush.addEventListener('click', subscribeUser);
+  btnDisablePush.addEventListener('click', unsubscribeUser);
+  btnTestPush.addEventListener('click', triggerTestNotification);
+
+  // Auto-run on load
+  window.addEventListener('load', initPush);
+</script>
+
+<style>
+  .push-settings-box {
+    padding: 2.5rem;
+    background: rgba(190, 52, 85, 0.02);
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(190, 52, 85, 0.08);
+  }
+
+  .push-status-alert {
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: var(--radius-sm);
+    font-size: 1.55rem;
+    line-height: 1.5;
+  }
+
+  .push-status-alert.warning {
+    background: rgba(245, 158, 11, 0.06);
+    border-left: 4px solid var(--warning);
+    color: var(--warning);
+  }
+
+  .push-status-card {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.6rem;
+    color: var(--text-dark);
+  }
+
+  .badge-status {
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-size: 1.35rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+  }
+
+  .badge-status.success {
+    background: rgba(16, 185, 129, 0.08);
+    color: var(--success);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+  }
+
+  .badge-status.pending {
+    background: rgba(245, 158, 11, 0.08);
+    color: var(--warning);
+    border: 1px solid rgba(245, 158, 11, 0.2);
+  }
+
+  .badge-status.error {
+    background: rgba(239, 68, 68, 0.08);
+    color: var(--danger);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+  }
+
+  .btn-accent {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+    color: var(--secondary) !important;
+    border: none;
+    box-shadow: var(--shadow-sm);
+    font-weight: 600;
+  }
+
+  .btn-accent:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* Weekly Schedule Styling */
+  .schedule-subtitle {
+    font-size: 1.55rem;
+    color: var(--text-muted);
+    margin-top: -2.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .schedule-timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+
+  .schedule-card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: var(--radius-md);
+    padding: 2.2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+  }
+
+  .schedule-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: rgba(190, 52, 85, 0.2);
+  }
+
+  .schedule-day-badge {
+    align-self: flex-start;
+    background: rgba(190, 52, 85, 0.08);
+    color: var(--primary);
+    border: 1px solid rgba(190, 52, 85, 0.15);
+    padding: 0.5rem 1.2rem;
+    border-radius: var(--radius-sm);
+    font-size: 1.5rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .schedule-time-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .time-range {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--secondary);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .group-class-type {
+    font-size: 1.45rem;
+    color: var(--text-muted);
+    background: rgba(0, 0, 0, 0.03);
+    padding: 0.4rem 1rem;
+    border-radius: var(--radius-sm);
+    display: inline-block;
+    align-self: flex-start;
+  }
+</style>

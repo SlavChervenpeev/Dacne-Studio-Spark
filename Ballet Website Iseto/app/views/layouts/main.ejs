@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <meta name="description" content="Dance Studio Spark — студио за балет и съвременни танци. Уроци за деца и възрастни.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/chatbot.css">
+</head>
+<body>
+  <%- include('../partials/navbar') %>
+
+  <% if (typeof messages !== 'undefined') { %>
+    <% if (messages.success && messages.success.length > 0) { %>
+      <div class="flash-message flash-success">
+        <i class="fas fa-check-circle"></i>
+        <span><%= messages.success[0] %></span>
+        <button class="flash-close" onclick="this.parentElement.remove()">&times;</button>
+      </div>
+    <% } %>
+    <% if (messages.error && messages.error.length > 0 && (typeof currentPage === 'undefined' || (currentPage !== 'login' && currentPage !== 'register'))) { %>
+      <div class="flash-message flash-error">
+        <i class="fas fa-exclamation-circle"></i>
+        <span><%= messages.error[0] %></span>
+        <button class="flash-close" onclick="this.parentElement.remove()">&times;</button>
+      </div>
+    <% } %>
+  <% } %>
+
+  <%- body %>
+
+  <%- include('../partials/footer') %>
+
+  <!-- Custom Confirmation Modal -->
+  <div id="custom-confirm-modal" class="custom-modal-overlay">
+    <div class="custom-modal-box">
+      <div class="custom-modal-icon">
+        <i class="fas fa-exclamation-triangle"></i>
+      </div>
+      <h3 id="custom-confirm-title">Потвърждение</h3>
+      <p id="custom-confirm-message">Наистина ли искате да извършите това действие?</p>
+      <div class="custom-modal-actions">
+        <button id="custom-confirm-cancel" class="btn btn-secondary">Отказ</button>
+        <button id="custom-confirm-ok" class="btn btn-danger">Потвърди</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/chatbot.js"></script>
+</body>
+</html>

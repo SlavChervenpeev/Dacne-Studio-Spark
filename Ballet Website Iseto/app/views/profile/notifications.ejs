@@ -1,0 +1,208 @@
+<main class="main-body">
+  <div class="profile-container">
+    <a href="/profile" class="back-link"><i class="fas fa-arrow-left"></i> Назад към профила</a>
+
+    <section class="section-title">
+      <h2><i class="fas fa-bell"></i> Център за известия</h2>
+      <p class="section-subtitle">Тук можете да видите всички напомняния за тренировки и съобщения от балетното студио</p>
+      <div class="title-underline"></div>
+    </section>
+
+    <div class="notifications-layout glass-card">
+      <% if (notifications.length === 0) { %>
+        <div class="notifications-empty-state">
+          <div class="empty-icon">🔔</div>
+          <h3>Нямате известия</h3>
+          <p>Всички бъдещи известия за тренировки ще се показват тук.</p>
+        </div>
+      <% } else { %>
+        <div class="notifications-list">
+          <% notifications.forEach(function(notif) { %>
+            <div class="notification-item <%= notif.is_read ? 'read' : 'unread' %>" id="notif-card-<%= notif.id %>">
+              <div class="notif-icon-wrapper">
+                <i class="fas <%= notif.is_read ? 'fa-envelope-open' : 'fa-envelope' %>"></i>
+              </div>
+              
+              <div class="notif-content">
+                <div class="notif-header">
+                  <h4><%= notif.title %></h4>
+                  <span class="notif-time">
+                    <i class="far fa-clock"></i> 
+                    <%= new Date(notif.created_at).toLocaleString('bg-BG', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) %>
+                  </span>
+                </div>
+                <p class="notif-message"><%= notif.message %></p>
+              </div>
+
+              
+            </div>
+          <% }) %>
+        </div>
+      <% } %>
+    </div>
+  </div>
+</main>
+
+<style>
+  .notifications-layout {
+    padding: 3rem;
+    margin-top: 2rem;
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+  }
+
+  .notifications-empty-state {
+    text-align: center;
+    padding: 6rem 2rem;
+  }
+
+  .empty-icon {
+    font-size: 5rem;
+    margin-bottom: 2rem;
+    animation: floatEmoji 3s ease-in-out infinite;
+  }
+
+  .notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .notification-item {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem 2.5rem;
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .notification-item:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: rgba(190, 52, 85, 0.15);
+  }
+
+  .notification-item.unread {
+    border-left: 4px solid var(--primary);
+    background: rgba(190, 52, 85, 0.02);
+  }
+
+  .notif-icon-wrapper {
+    font-size: 1.8rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 4.8rem;
+    height: 4.8rem;
+    border-radius: 50%;
+    background: rgba(190, 52, 85, 0.08);
+    flex-shrink: 0;
+    transition: var(--transition);
+  }
+
+  .notification-item:hover .notif-icon-wrapper {
+    transform: scale(1.05);
+    background: rgba(190, 52, 85, 0.12);
+  }
+
+  .notification-item.read .notif-icon-wrapper {
+    color: var(--text-muted);
+    background: rgba(0, 0, 0, 0.04);
+  }
+
+  .notif-content {
+    flex-grow: 1;
+  }
+
+  .notif-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.6rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .notif-header h4 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--secondary);
+    font-family: var(--font-body);
+  }
+
+  .notification-item.read .notif-header h4 {
+    color: var(--text-dark);
+    font-weight: 500;
+  }
+
+  .notif-time {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .notif-message {
+    margin: 0;
+    font-size: 1.45rem;
+    color: var(--text-dark);
+    line-height: 1.5;
+  }
+
+  .notification-item.read .notif-message {
+    color: var(--text-muted);
+  }
+
+  .btn-mark-read {
+    flex-shrink: 0;
+    background: rgba(190, 52, 85, 0.08);
+    color: var(--primary);
+    border: 1px solid rgba(190, 52, 85, 0.15);
+    font-weight: 600;
+    font-size: 1.3rem;
+    padding: 0.8rem 1.4rem;
+    border-radius: var(--radius-sm);
+    transition: var(--transition);
+    cursor: pointer;
+  }
+
+  .btn-mark-read:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+  }
+
+  @keyframes floatEmoji {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  @media (max-width: 768px) {
+    .notification-item {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+
+    .notif-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.4rem;
+    }
+
+    .btn-mark-read {
+      width: 100%;
+      text-align: center;
+    }
+  }
+</style>

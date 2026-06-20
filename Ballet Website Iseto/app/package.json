@@ -1,0 +1,32 @@
+{
+  "name": "dance-studio-spark",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "dance",
+    "ballet",
+    "studio"
+  ],
+  "author": "Dance Studio Spark",
+  "license": "ISC",
+  "description": "Dance Studio Spark - MVC web application",
+  "dependencies": {
+    "@google/genai": "^2.8.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.3.1",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "express-ejs-layouts": "^2.5.1",
+    "express-flash": "^0.0.2",
+    "express-session": "^1.19.0",
+    "method-override": "^3.0.0",
+    "multer": "^2.2.0",
+    "nodemailer": "^8.0.10",
+    "sql.js": "^1.14.1",
+    "web-push": "^3.6.7"
+  }
+}

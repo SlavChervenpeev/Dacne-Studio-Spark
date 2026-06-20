@@ -1,0 +1,99 @@
+<header class="header">
+  <nav class="navbar">
+    <a href="/" class="nav-branding">
+      <span class="brand-icon">🩰</span>
+      <span>Dance Studio Spark</span>
+    </a>
+
+    <ul class="nav-menu">
+      <li class="nav-item">
+        <a href="/" class="nav-link <%= currentPage === 'home' ? 'active' : '' %>">
+          <i class="fas fa-home"></i> Начало
+        </a>
+      </li>
+      <li class="nav-item nav-dropdown">
+        <a href="#" class="nav-link <%= currentPage === 'groups' ? 'active' : '' %>">
+          <i class="fas fa-users"></i> Групи <i class="fas fa-chevron-down nav-dropdown-arrow"></i>
+        </a>
+        <ul class="nav-dropdown-menu">
+          <li><a href="/groups/beginners"><i class="fas fa-child"></i> Начинаещи деца</a></li>
+          <li><a href="/groups/advanced"><i class="fas fa-star"></i> Напреднали деца</a></li>
+          <li><a href="/groups/adults"><i class="fas fa-user-friends"></i> Възрастни</a></li>
+        </ul>
+      </li>
+      <li class="nav-item">
+        <a href="/schedule" class="nav-link <%= currentPage === 'schedule' ? 'active' : '' %>">
+          <i class="fas fa-calendar-alt"></i> График
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="/teacher" class="nav-link <%= currentPage === 'teacher' ? 'active' : '' %>">
+          <i class="fas fa-chalkboard-teacher"></i> Преподавател
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="/costume-designer" class="nav-link <%= currentPage === 'costume-designer' ? 'active' : '' %>">
+          <i class="fas fa-wand-magic-sparkles"></i> AI Дизайнер
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="/contacts" class="nav-link <%= currentPage === 'contacts' ? 'active' : '' %>">
+          <i class="fas fa-envelope"></i> Контакт
+        </a>
+      </li>
+
+      <% if (isLoggedIn) { %>
+        <li class="nav-item">
+          <a href="/profile/notifications" class="nav-link nav-link-notifications <%= currentPage === 'notifications' ? 'active' : '' %>" style="position: relative; display: inline-flex; align-items: center; gap: 0.5rem;">
+            <i class="fas fa-bell"></i> Известия
+            <% if (unreadNotificationsCount > 0) { %>
+              <span id="nav-notifications-badge" class="nav-badge"><%= unreadNotificationsCount %></span>
+            <% } %>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="/profile" class="nav-link nav-link-accent <%= currentPage === 'profile' ? 'active' : '' %>">
+            <i class="fas fa-user-circle"></i> Профил
+          </a>
+        </li>
+        <% if (userRole === 'admin') { %>
+          <li class="nav-item">
+            <a href="/admin" class="nav-link nav-link-admin <%= currentPage === 'admin' ? 'active' : '' %>">
+              <i class="fas fa-shield-alt"></i> Админ
+            </a>
+          </li>
+        <% } %>
+        <li class="nav-item nav-auth-mobile">
+          <a href="/auth/logout" class="nav-link nav-link-logout">
+            <i class="fas fa-sign-out-alt"></i> Изход
+          </a>
+        </li>
+      <% } else { %>
+        <li class="nav-item nav-auth-mobile">
+          <a href="/auth/login" class="nav-link nav-link-accent">
+            <i class="fas fa-sign-in-alt"></i> Вход
+          </a>
+        </li>
+      <% } %>
+    </ul>
+
+    <!-- Desktop Auth -->
+    <div class="nav-auth-desktop">
+      <% if (isLoggedIn) { %>
+        <a href="/auth/logout" class="nav-link nav-link-logout">
+          <i class="fas fa-sign-out-alt"></i> Изход
+        </a>
+      <% } else { %>
+        <a href="/auth/login" class="nav-link nav-link-accent">
+          <i class="fas fa-sign-in-alt"></i> Вход
+        </a>
+      <% } %>
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+  </nav>
+</header>

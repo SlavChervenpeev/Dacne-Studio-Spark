@@ -1,0 +1,78 @@
+<main class="main-body">
+  <!-- Connect section -->
+  <section class="apple-section section-dark reveal">
+    <div class="apple-section-inner">
+      <h1 class="apple-title-huge" style="text-align: center; color: #fff;">Контакт с нас</h1>
+      <p class="apple-subtitle" style="text-align: center; color: rgba(255,255,255,0.8); margin-bottom: 6rem;">Винаги сме тук, за да отговорим на вашите въпроси и да ви посрещнем в нашето студио.</p>
+
+      <div class="contacts-grid">
+        <div class="contact-card glass-card" style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: #fff;">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <h3 style="color: #fff;">Телефон</h3>
+          <p><a href="tel:+359888502289" style="color: rgba(255,255,255,0.8);">+359 888 502 289</a></p>
+        </div>
+
+        <div class="contact-card glass-card" style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: #fff;">
+          <div class="contact-icon"><i class="fas fa-envelope-open-text"></i></div>
+          <h3 style="color: #fff;">Email</h3>
+          <p><a href="mailto:dancestudiospark@gmail.com" style="color: rgba(255,255,255,0.8);">dancestudiospark@gmail.com</a></p>
+        </div>
+
+        <div class="contact-card glass-card" style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: #fff;">
+          <div class="contact-icon"><i class="fab fa-facebook-f"></i></div>
+          <h3 style="color: #fff;">Facebook</h3>
+          <p><a href="https://www.facebook.com/share/1CWHaAsrZc/?mibextid=wwXIfr" target="_blank" style="color: rgba(255,255,255,0.8);">Dance Studio Spark</a></p>
+        </div>
+
+        <div class="contact-card glass-card" style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: #fff;">
+          <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+          <h3 style="color: #fff;">Instagram</h3>
+          <p><a href="https://www.instagram.com/dancestudiospark/" target="_blank" style="color: rgba(255,255,255,0.8);">@dancestudiospark</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form and Location section -->
+  <section class="apple-section section-light reveal">
+    <div class="apple-section-inner responsive-contact-grid">
+      <div class="contact-form-section">
+        <h2 class="apple-title" style="text-align: left; font-size: 3.6rem;">Изпратете запитване</h2>
+        <p class="apple-subtitle" style="text-align: left;">Очакваме вашите съобщения директно тук.</p>
+        <div class="google-form-wrapper" style="border-radius: 2rem; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.08);">
+          <form action="/contact" method="POST" class="auth-form" style="background: var(--bg-card); padding: 3rem; margin: 0; border: none;">
+            <div class="form-group" style="margin-bottom: 1.5rem;">
+              <label for="name" style="font-weight: 600; font-size: 1.45rem; color: var(--text-dark); margin-bottom: 0.5rem; display: block;">Име</label>
+              <input type="text" id="name" name="name" required placeholder="Вашето име" style="width: 100%; border: 1.5px solid rgba(0,0,0,0.1); padding: 1.2rem; border-radius: 1rem; font-family: var(--font-body); font-size: 1.5rem; background: #fff; transition: all 0.3s; outline: none;" onfocus="this.style.borderColor='var(--primary)';" onblur="this.style.borderColor='rgba(0,0,0,0.1)';">
+            </div>
+            <div class="form-group" style="margin-bottom: 1.5rem;">
+              <label for="email" style="font-weight: 600; font-size: 1.45rem; color: var(--text-dark); margin-bottom: 0.5rem; display: block;">Имейл</label>
+              <input type="email" id="email" name="email" required placeholder="example@email.com" style="width: 100%; border: 1.5px solid rgba(0,0,0,0.1); padding: 1.2rem; border-radius: 1rem; font-family: var(--font-body); font-size: 1.5rem; background: #fff; transition: all 0.3s; outline: none;" onfocus="this.style.borderColor='var(--primary)';" onblur="this.style.borderColor='rgba(0,0,0,0.1)';">
+            </div>
+            <div class="form-group" style="margin-bottom: 2rem;">
+              <label for="message" style="font-weight: 600; font-size: 1.45rem; color: var(--text-dark); margin-bottom: 0.5rem; display: block;">Съобщение</label>
+              <textarea id="message" name="message" required rows="5" placeholder="Какво бихте искали да ни попитате?" style="width: 100%; border: 1.5px solid rgba(0,0,0,0.1); padding: 1.2rem; border-radius: 1rem; font-family: var(--font-body); font-size: 1.5rem; background: #fff; resize: vertical; transition: all 0.3s; outline: none;" onfocus="this.style.borderColor='var(--primary)';" onblur="this.style.borderColor='rgba(0,0,0,0.1)';"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" style="width: 100%; font-size: 1.6rem; padding: 1.4rem; justify-content: center;"><i class="fas fa-paper-plane" style="margin-right: 0.8rem;"></i>Изпрати запитване</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="map-section">
+        <h2 class="apple-title" style="text-align: left; font-size: 3.6rem;">Къде сме</h2>
+        <p class="apple-subtitle" style="text-align: left;">Локация на нашето студио.</p>
+        <div class="map" style="border-radius: 2rem; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.08);">
+          <iframe 
+            src="https://maps.google.com/maps?q=Dance+Studio+Spark,Plovdiv&t=&z=17&ie=UTF8&iwloc=&output=embed" 
+            width="100%" 
+            height="400" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy"
+            title="Карта">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>

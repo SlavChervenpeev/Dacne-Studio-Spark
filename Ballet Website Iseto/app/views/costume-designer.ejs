@@ -1,0 +1,273 @@
+<main class="main-body">
+  <!-- Hero Section -->
+  <section class="apple-section section-dark reveal" style="padding-bottom: 6rem;">
+    <div class="apple-section-inner" style="text-align: center;">
+      <h1 class="apple-title-huge" style="color: #fff;">Дизайнер на<br>костюми</h1>
+      <p class="apple-subtitle" style="color: rgba(255,255,255,0.8); max-width: 70rem; margin: 0 auto 4rem;">
+        Създайте уникални балетни костюми с помощта на изкуствен интелект.
+        Изберете стил, тема и цветове — AI ще генерира ексклузивен дизайн за вас.
+      </p>
+    </div>
+  </section>
+
+  <!-- Designer Section -->
+  <section class="apple-section section-light reveal" style="padding-top: 6rem;">
+    <div class="apple-section-inner">
+      <div class="costume-designer-layout">
+        <!-- Controls Panel -->
+        <div class="costume-controls-panel">
+          <div class="costume-panel-header">
+            <i class="fas fa-sliders-h"></i>
+            <h2>Параметри на дизайна</h2>
+          </div>
+
+          <!-- Costume Type -->
+          <div class="costume-field">
+            <label class="costume-label">
+              <i class="fas fa-tshirt"></i> Тип костюм
+            </label>
+            <div class="costume-options-grid" id="costumeTypeGrid">
+              <button class="costume-option active" data-value="tutu-classic">
+                <span class="option-icon">🩰</span>
+                <span class="option-label">Класическа пачка</span>
+              </button>
+              <button class="costume-option" data-value="tutu-romantic">
+                <span class="option-icon">💃</span>
+                <span class="option-label">Романтична пачка</span>
+              </button>
+              <button class="costume-option" data-value="leotard">
+                <span class="option-icon">🎽</span>
+                <span class="option-label">Трико</span>
+              </button>
+              <button class="costume-option" data-value="modern-dress">
+                <span class="option-icon">👗</span>
+                <span class="option-label">Модерна рокля</span>
+              </button>
+              <button class="costume-option" data-value="male-costume">
+                <span class="option-icon">🤴</span>
+                <span class="option-label">Мъжки костюм</span>
+              </button>
+              <button class="costume-option" data-value="full-ensemble">
+                <span class="option-icon">👑</span>
+                <span class="option-label">Пълен ансамбъл</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Theme -->
+          <div class="costume-field">
+            <label class="costume-label">
+              <i class="fas fa-palette"></i> Тема / Стил
+            </label>
+            <div class="costume-options-grid" id="themeGrid">
+              <button class="costume-option active" data-value="swan-lake">
+                <span class="option-icon">🦢</span>
+                <span class="option-label">Лебедово езеро</span>
+              </button>
+              <button class="costume-option" data-value="nutcracker">
+                <span class="option-icon">🎄</span>
+                <span class="option-label">Лешникотрошачката</span>
+              </button>
+              <button class="costume-option" data-value="sleeping-beauty">
+                <span class="option-icon">🌹</span>
+                <span class="option-label">Спящата красавица</span>
+              </button>
+              <button class="costume-option" data-value="giselle">
+                <span class="option-icon">👻</span>
+                <span class="option-label">Жизел</span>
+              </button>
+              <button class="costume-option" data-value="don-quixote">
+                <span class="option-icon">🇪🇸</span>
+                <span class="option-label">Дон Кихот</span>
+              </button>
+              <button class="costume-option" data-value="fairy-tale">
+                <span class="option-icon">✨</span>
+                <span class="option-label">Приказна тема</span>
+              </button>
+              <button class="costume-option" data-value="nature">
+                <span class="option-icon">🌿</span>
+                <span class="option-label">Природа</span>
+              </button>
+              <button class="costume-option" data-value="celestial">
+                <span class="option-icon">🌌</span>
+                <span class="option-label">Космос</span>
+              </button>
+              <button class="costume-option" data-value="fire">
+                <span class="option-icon">🔥</span>
+                <span class="option-label">Огън</span>
+              </button>
+              <button class="costume-option" data-value="ocean">
+                <span class="option-icon">🌊</span>
+                <span class="option-label">Океан</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Colors -->
+          <div class="costume-field">
+            <label class="costume-label">
+              <i class="fas fa-fill-drip"></i> Цветова палитра
+            </label>
+            <div class="costume-color-presets" id="colorPresets">
+              <button class="color-preset active" data-value="white and silver" title="Бяло и сребърно">
+                <span class="color-swatch" style="background: linear-gradient(135deg, #ffffff, #c0c0c0);"></span>
+                <span>Бяло & Сребро</span>
+              </button>
+              <button class="color-preset" data-value="pink and gold" title="Розово и златно">
+                <span class="color-swatch" style="background: linear-gradient(135deg, #f8a4c8, #ffd700);"></span>
+                <span>Розово & Злато</span>
+              </button>
+              <button class="color-preset" data-value="royal blue and gold" title="Синьо и златно">
+                <span class="color-swatch" style="background: linear-gradient(135deg, #1e3a8a, #ffd700);"></span>
+                <span>Синьо & Злато</span>
+              </button>
+              <button class="color-preset" data-value="deep red and black" title="Червено и черно">
+                <span class="color-swatch" style="background: linear-gradient(135deg, #b91c1c, #1a1a2e);"></span>
+                <span>Червено & Черно</span>
+              </button>
+              <button class="color-preset" data-value="emerald green and gold" title="Зелено и златно">
+                <span class="color-swatch" style="background: linear-gradient(135deg, #065f46, #ffd700);"></span>
+                <span>Зелено & Злато</span>
+              </button>
+              <button class="color-preset" data-value="lavender and silver" title="Лавандула и сребро">
+                <span class="color-swatch" style="background: linear-gradient(135deg, #c4b5fd, #e5e7eb);"></span>
+                <span>Лавандула</span>
+              </button>
+              <button class="color-preset" data-value="black and gold" title="Черно и златно">
+                <span class="color-swatch" style="background: linear-gradient(135deg, #1a1a2e, #ffd700);"></span>
+                <span>Черно & Злато</span>
+              </button>
+              <button class="color-preset" data-value="coral and peach" title="Корал и праскова">
+                <span class="color-swatch" style="background: linear-gradient(135deg, #f87171, #fecaca);"></span>
+                <span>Корал</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Mood -->
+          <div class="costume-field">
+            <label class="costume-label">
+              <i class="fas fa-theater-masks"></i> Настроение
+            </label>
+            <div class="costume-mood-row" id="moodGrid">
+              <button class="mood-btn active" data-value="elegant">Елегантно</button>
+              <button class="mood-btn" data-value="dramatic">Драматично</button>
+              <button class="mood-btn" data-value="ethereal">Ефирно</button>
+              <button class="mood-btn" data-value="powerful">Мощно</button>
+              <button class="mood-btn" data-value="playful">Игриво</button>
+            </div>
+          </div>
+
+          <!-- Extra details -->
+          <div class="costume-field">
+            <label class="costume-label">
+              <i class="fas fa-pen-fancy"></i> Допълнителни детайли <span class="label-optional">(по желание)</span>
+            </label>
+            <input type="text" class="costume-input" id="costumeDetails" placeholder="напр. пера, кристали, цветя, дантела..." maxlength="120">
+          </div>
+
+          <!-- Generate Button -->
+          <button class="costume-generate-btn" id="generateBtn">
+            <span class="btn-content">
+              <i class="fas fa-wand-magic-sparkles"></i>
+              Генерирай дизайн
+            </span>
+            <span class="btn-loading" style="display: none;">
+              <span class="btn-spinner"></span>
+              Генериране...
+            </span>
+          </button>
+
+          <p class="costume-hint">
+            <i class="fas fa-info-circle"></i>
+            Генерирането отнема 10–30 секунди. Всеки дизайн е уникален.
+          </p>
+        </div>
+
+        <!-- Result Panel -->
+        <div class="costume-result-panel">
+          <!-- Empty state -->
+          <div class="costume-empty-state" id="emptyState">
+            <div class="empty-icon-wrapper">
+              <i class="fas fa-wand-magic-sparkles"></i>
+            </div>
+            <h3>Вашият дизайн ще се появи тук</h3>
+            <p>Изберете параметрите и натиснете "Генерирай дизайн"</p>
+          </div>
+
+          <!-- Loading state -->
+          <div class="costume-loading-state" id="loadingState" style="display: none;">
+            <div class="costume-loader">
+              <div class="loader-ring"></div>
+              <div class="loader-ring"></div>
+              <div class="loader-ring"></div>
+            </div>
+            <h3>AI създава вашия дизайн...</h3>
+            <p class="loading-subtitle">Това може да отнеме 10–30 секунди</p>
+            <div class="loading-progress-bar">
+              <div class="loading-progress-fill"></div>
+            </div>
+          </div>
+
+          <!-- Result state -->
+          <div class="costume-result-state" id="resultState" style="display: none;">
+            <div class="costume-image-frame">
+              <img id="generatedImage" src="" alt="Генериран балетен костюм">
+            </div>
+            <div class="costume-result-actions">
+              <button class="costume-action-btn" id="downloadBtn" title="Изтегли изображението">
+                <i class="fas fa-download"></i> Изтегли
+              </button>
+              <button class="costume-action-btn" id="regenerateBtn" title="Генерирай ново">
+                <i class="fas fa-redo"></i> Ново
+              </button>
+            </div>
+            <div class="costume-result-meta" id="resultMeta"></div>
+          </div>
+
+          <!-- Error state -->
+          <div class="costume-error-state" id="errorState" style="display: none;">
+            <div class="error-icon-wrapper">
+              <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <h3 id="errorTitle">Грешка</h3>
+            <p id="errorMessage">Нещо се обърка.</p>
+            <button class="costume-action-btn" id="retryBtn">
+              <i class="fas fa-redo"></i> Опитай отново
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info Section -->
+  <section class="apple-section section-cream reveal">
+    <div class="apple-section-inner" style="text-align: center;">
+      <h2 class="apple-title" style="font-size: 3.6rem;">Как работи?</h2>
+      <p class="apple-subtitle" style="max-width: 60rem; margin: 0 auto 5rem;">
+        AI дизайнерът използва невронна мрежа, обучена върху милиони изображения,
+        за да създаде уникални концептуални дизайни за балетни костюми.
+      </p>
+      <div class="costume-how-grid">
+        <div class="costume-how-card">
+          <div class="how-step-num">1</div>
+          <h3>Изберете параметри</h3>
+          <p>Тип костюм, тема, цветова палитра и настроение за вашия дизайн.</p>
+        </div>
+        <div class="costume-how-card">
+          <div class="how-step-num">2</div>
+          <h3>AI генерира</h3>
+          <p>Изкуственият интелект създава уникален дизайн базиран на вашите предпочитания.</p>
+        </div>
+        <div class="costume-how-card">
+          <div class="how-step-num">3</div>
+          <h3>Запазете и споделете</h3>
+          <p>Изтеглете генерирания дизайн или генерирайте нов, докато получите перфектния.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/js/costume-designer.js"></script>

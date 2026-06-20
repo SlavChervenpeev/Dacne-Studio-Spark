@@ -1,0 +1,43 @@
+<% const hasError = (typeof error !== 'undefined' && error); %>
+<main class="main-body">
+  <div class="auth-container">
+    <div class="auth-card glass-card <%= hasError ? 'has-error' : '' %>">
+      <div class="auth-header">
+        <span class="auth-icon">🩰</span>
+        <h2>Вход</h2>
+        <p>Влезте в акаунта си</p>
+      </div>
+
+      <% if (hasError) { %>
+        <div class="auth-error-msg">
+          <i class="fas fa-exclamation-circle"></i>
+          <span><%= error %></span>
+        </div>
+      <% } %>
+
+      <form action="/auth/login" method="POST" class="auth-form">
+        <div class="form-group">
+          <label for="email"><i class="fas fa-envelope"></i> Email</label>
+          <input type="email" id="email" name="email" class="<%= hasError ? 'input-error' : '' %>" required placeholder="example@email.com" autocomplete="email">
+        </div>
+
+        <div class="form-group">
+          <label for="password"><i class="fas fa-lock"></i> Парола</label>
+          <input type="password" id="password" name="password" class="<%= hasError ? 'input-error' : '' %>" required placeholder="••••••" autocomplete="current-password">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          <i class="fas fa-sign-in-alt"></i> Вход
+        </button>
+      </form>
+
+      <div class="auth-forgot">
+        <a href="/auth/forgot-password"><i class="fas fa-key"></i> Забравена парола?</a>
+      </div>
+
+      <div class="auth-footer">
+        <p>Нямате акаунт? <a href="/auth/register">Регистрирайте се</a></p>
+      </div>
+    </div>
+  </div>
+</main>
