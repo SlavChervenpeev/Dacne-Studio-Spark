@@ -1,0 +1,1111 @@
+Document loaded.
+P2 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P5 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P6 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=317500 Bold=True Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P8 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P11 [normal]: Text='' Align=LEFT (0)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P16 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P18 [Heading 1]: Text='I.  Увод' Align=CENTER (1)
+  Run: Text='I.  Увод' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P19 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P21 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P23 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P25 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P27 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P29 [normal]: Text='' Align=LEFT (0)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P30 [normal]: Text='' Align=LEFT (0)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P31 [Heading 1]: Text='II. Използвани технологии ' Align=CENTER (1)
+  Run: Text='II. Използвани технологии' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+  Run: Text=' ' FontName=None FontSize=None Bold=None Color=4472C4 Underline=None
+P32 [Heading 2]: Text='Python' Align=JUSTIFY (3)
+  Run: Text='Python' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P33 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P34 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P36 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P38 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P40 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P42 [Heading 2]: Text='Django Rest Framework' Align=None
+  Run: Text='Django Rest Framework' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P43 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P44 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P46 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P48 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P49 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P51 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P52 [Heading 2]: Text='Gunicorn' Align=None
+  Run: Text='Gunicorn' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P53 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=Times New Roman FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P54 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P56 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P58 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P59 [Heading 2]: Text='Django Knox' Align=None
+  Run: Text='Django Knox' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P60 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P62 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P64 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P66 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P68 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P70 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P72 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P73 [Heading 2]: Text='MySQL' Align=None
+  Run: Text='MySQL' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P74 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P75 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P77 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P79 [Heading 2]: Text='TypeScript' Align=None
+  Run: Text='TypeScript' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P80 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P82 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P83 [Heading 2]: Text='Next.js' Align=None
+  Run: Text='Next.js' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P84 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P85 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P87 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P89 [Heading 2]: Text='Axios' Align=None
+  Run: Text='Axios' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P90 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P91 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P93 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P95 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P97 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P99 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P100 [Heading 2]: Text='Tailwind CSS' Align=None
+  Run: Text='Tailwind CSS' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P101 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P102 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P104 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P106 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P107 [Heading 2]: Text='Nginx' Align=None
+  Run: Text='Nginx' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P108 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P109 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P111 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P113 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P115 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P116 [Heading 2]: Text='Systemctl' Align=None
+  Run: Text='Systemctl' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P117 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P118 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P120 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P122 [normal]: Text=' ' Align=None
+  Run: Text=' ' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+P123 [Heading 2]: Text='Stripe' Align=None
+  Run: Text='Stripe' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P124 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P125 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P127 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P129 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P131 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P133 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P136 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P137 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P138 [Heading 2]: Text='Mailgun' Align=None
+  Run: Text='Mailgun' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P139 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P140 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P143 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P144 [Heading 2]: Text='Cloudflare' Align=None
+  Run: Text='Cloudflare' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P145 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P146 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P148 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P150 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P151 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P152 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P153 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P154 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P155 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P156 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P157 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P158 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P159 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P160 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P161 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P162 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P163 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P164 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P165 [Heading 1]: Text='III. Планиране и функционалност' Align=JUSTIFY (3)
+  Run: Text='III. Планиране и функционалност' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P166 [Heading 2]: Text='Проучване на пазара' Align=None
+  Run: Text='Проучване на пазара' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P167 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P168 [Heading 2]: Text='Въведение' Align=None
+  Run: Text='Въведение' FontName=None FontSize=177800 Bold=None Color=2F5496 Underline=None
+P170 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P172 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P173 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P174 [Heading 2]: Text='Анализ на съществуващите решения' Align=None
+  Run: Text='Анализ на съществуващите решения' FontName=None FontSize=177800 Bold=None Color=2F5496 Underline=None
+P175 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P177 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P179 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P181 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P183 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P185 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P187 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P189 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P191 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P193 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P195 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P197 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P198 [Heading 2]: Text='Единствената налична система за отчитане на EasyPay офиси' Align=None
+  Run: Text='Единствената налична система за отчитане на EasyPay офиси' FontName=None FontSize=177800 Bold=None Color=2F5496 Underline=None
+P199 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P201 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P203 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P205 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P207 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P209 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P211 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P213 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P215 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P217 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P218 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P219 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P220 [Heading 2]: Text='Обобщение на резултатите от проучването' Align=None
+  Run: Text='Обобщение на резултатите от проучването' FontName=None FontSize=None Bold=None Color=None Underline=None
+P221 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P223 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P225 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P227 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P229 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P231 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P232 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P233 [Heading 2]: Text='Заключение' Align=None
+  Run: Text='Заключение' FontName=None FontSize=None Bold=None Color=None Underline=None
+P234 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P236 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P238 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P240 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P242 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P244 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P246 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P248 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P249 [Heading 2]: Text='Компоненти' Align=None
+  Run: Text='Компоненти' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P250 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P251 [Heading 2]: Text='Основна функционалност' Align=None
+  Run: Text='Основна функционалност' FontName=None FontSize=None Bold=None Color=None Underline=None
+P252 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P254 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P256 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P258 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P260 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P262 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P264 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P266 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P268 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P270 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P272 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P274 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P277 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P279 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P281 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P283 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P284 [Heading 2]: Text='Приложения' Align=None
+  Run: Text='Приложения' FontName=None FontSize=None Bold=None Color=None Underline=None
+P285 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P287 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P289 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P291 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P293 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P296 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P297 [Heading 2]: Text='Сървърна част' Align=None
+  Run: Text='Сървърна част' FontName=None FontSize=None Bold=None Color=None Underline=None
+P298 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P300 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P302 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P304 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P306 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P308 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P310 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P311 [Heading 2]: Text='Клиентска част' Align=None
+  Run: Text='Клиентска част' FontName=None FontSize=None Bold=None Color=None Underline=None
+P312 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P314 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P316 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P318 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P319 [Heading 2]: Text='Бази данни' Align=None
+  Run: Text='Бази данни' FontName=None FontSize=None Bold=None Color=None Underline=None
+P320 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P322 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P324 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P326 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P328 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P330 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P332 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P334 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P336 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P338 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P340 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P342 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P343 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P345 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P346 [Heading 2]: Text='План на разработка' Align=None
+  Run: Text='План на разработка' FontName=None FontSize=None Bold=None Color=None Underline=None
+P347 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P349 [Heading 4]: Text='Основни стъпки в изграждането на платформата' Align=None
+  Run: Text='Основни стъпки в изграждането на платформата' FontName=None FontSize=165100 Bold=None Color=2F5496 Underline=None
+P350 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P352 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P354 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P356 [normal]: Text=' ' Align=JUSTIFY (3)
+  Run: Text=' ' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P358 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P360 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P362 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P364 [normal]: Text=' ' Align=JUSTIFY (3)
+  Run: Text=' ' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+P366 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P368 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P370 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P372 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P374 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P376 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P378 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P380 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P382 [Heading 4]: Text='Оптимизации на разработката и бъдеща поддръжка' Align=None
+  Run: Text='Оптимизации на разработката и бъдеща поддръжка' FontName=None FontSize=165100 Bold=None Color=2F5496 Underline=None
+P383 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P385 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P387 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P389 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P391 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P393 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P395 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P397 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P399 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P400 [Heading 4]: Text='Акаунт система' Align=None
+  Run: Text='Акаунт система' FontName=None FontSize=165100 Bold=None Color=2F5496 Underline=None
+P401 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P403 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P405 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P407 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P409 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P411 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P413 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P415 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P417 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P419 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P421 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P423 [Heading 4]: Text='Разработка на абонаментни плащания' Align=None
+  Run: Text='Разработка на абонаментни плащания' FontName=None FontSize=165100 Bold=None Color=2F5496 Underline=None
+P424 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P426 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P428 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P430 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P432 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P434 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P436 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P438 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P440 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P442 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P444 [Heading 4]: Text='Разработка на отчетна система за касиери' Align=None
+  Run: Text='Разработка на отчетна система за касиери' FontName=None FontSize=165100 Bold=None Color=2F5496 Underline=None
+P445 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P447 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P449 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P454 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P458 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P464 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P468 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P474 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P478 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P479 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P481 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P483 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P485 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P487 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P489 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P491 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P493 [normal]: Text='	' Align=JUSTIFY (3)
+  Run: Text='	' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+P495 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P497 [Heading 4]: Text='SEO оптимизация' Align=None
+  Run: Text='SEO оптимизация' FontName=None FontSize=165100 Bold=None Color=2F5496 Underline=None
+P498 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P500 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P501 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P503 [Heading 4]: Text='Административен панел' Align=None
+  Run: Text='Административен панел' FontName=None FontSize=165100 Bold=None Color=2F5496 Underline=None
+P504 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P506 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P514 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P515 [Heading 4]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P516 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P517 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P518 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P519 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P520 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P521 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P522 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P523 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P524 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P525 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P526 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P527 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P528 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P529 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P530 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P531 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P532 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P533 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P534 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P535 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P536 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P537 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P538 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P539 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P540 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P541 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P542 [Heading 1]: Text='IV. Реализация' Align=CENTER (1)
+  Run: Text='I' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+  Run: Text='V. Реализация' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P543 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P544 [Heading 2]: Text='Общ вид' Align=None
+  Run: Text='Общ вид' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P545 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P547 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P561 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P562 [Heading 2]: Text='Начална страница' Align=None
+  Run: Text='Начална страница' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P563 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P565 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P566 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P568 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P569 [Heading 2]: Text='Вход' Align=None
+  Run: Text='Вход' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P570 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P572 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P574 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P575 [Heading 2]: Text='Регистрация' Align=None
+  Run: Text='Регистрация' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P576 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P578 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P580 [Heading 2]: Text='Условия за използване и политика на поверителност' Align=None
+  Run: Text='Условия за използване и политика на поверителност' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P581 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P583 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P585 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P587 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P589 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P591 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P592 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P594 [Heading 2]: Text='Страница с ценоразпис на абонаментни планове ' Align=None
+  Run: Text='Страница с ценоразпис на абонаментни планове ' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P595 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P596 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P598 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P600 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P604 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P606 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P607 [Heading 2]: Text='За нас ' Align=None
+  Run: Text='За нас ' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P608 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P609 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P611 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P613 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P614 [Heading 2]: Text='Моят профил' Align=None
+  Run: Text='Моят профил' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P615 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P616 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P618 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P620 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P622 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P628 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P630 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P631 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P633 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P634 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P636 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P638 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P641 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P643 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P646 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P647 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P649 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P650 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P652 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P654 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P655 [Heading 2]: Text='Моите касиери' Align=None
+  Run: Text='Моите касиери' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P656 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P657 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P659 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P661 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P665 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P667 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P668 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P670 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P673 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P675 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P680 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P682 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P684 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P685 [Heading 2]: Text='Моите отчети' Align=None
+  Run: Text='Моите отчети' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P686 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P687 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P689 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P691 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P702 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P704 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P706 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P707 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P709 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P711 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P712 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P714 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P716 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P718 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P719 [Heading 2]: Text='Система за известия' Align=None
+  Run: Text='Система за известия' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P720 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P722 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P724 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P728 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P730 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P731 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P733 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P734 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P736 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P737 [Heading 2]: Text='Създаване на коментари' Align=None
+  Run: Text='Създаване на коментари' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P738 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P740 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P742 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P744 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P745 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P747 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P748 [Heading 2]: Text='Създаване на отчети ' Align=None
+  Run: Text='Създаване на отчети ' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P749 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P751 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P753 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P755 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P757 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P760 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P762 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P764 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P766 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P768 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P770 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P772 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P774 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P776 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P778 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P779 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P781 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P782 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P783 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P784 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P785 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P786 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P787 [Heading 2]: Text='Административен панел' Align=None
+  Run: Text='Административен панел' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P788 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P790 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P792 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P793 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P795 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P797 [normal]: Text='' Align=CENTER (1)
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P799 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P801 [normal]: Text='' Align=LEFT (0)
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P803 [normal]: Text='' Align=LEFT (0)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P805 [normal]: Text='' Align=LEFT (0)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P806 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P808 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P809 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P811 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P812 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P814 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P815 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P817 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P818 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P820 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P822 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P824 [Heading 1]: Text='V. Заключение' Align=CENTER (1)
+  Run: Text='V. Заключение' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P825 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P827 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P829 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P831 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P833 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P835 [normal]: Text='' Align=None
+  Run: Text='' FontName=Times New Roman FontSize=152400 Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P837 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P838 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P840 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P842 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P843 [Heading 2]: Text='Бъдещо развитие' Align=None
+  Run: Text='Бъдещо развитие' FontName=None FontSize=None Bold=None Color=None Underline=None
+P844 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P846 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P848 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P850 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P852 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P854 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P856 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P858 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P860 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P862 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P864 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P866 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P868 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P870 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P872 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P874 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P876 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P878 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P880 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P882 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P884 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P886 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P888 [Heading 2]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P889 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P890 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P891 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P892 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P893 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P894 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P895 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P896 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P897 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P898 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P899 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P900 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P901 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P902 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P903 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P904 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P905 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P906 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P907 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P908 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P909 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P910 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P911 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P912 [normal]: Text='' Align=JUSTIFY (3)
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
+P913 [Heading 1]: Text='Използвана литература' Align=CENTER (1)
+  Run: Text='Използвана литература' FontName=None FontSize=None Bold=None Color=2F5496 Underline=None
+P914 [normal]: Text='' Align=None
+  Run: Text='' FontName=None FontSize=None Bold=None Color=None Underline=None
